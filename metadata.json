@@ -1,0 +1,5 @@
+{
+  "name": "Cybersecurity News Agent",
+  "description": "An AI agent that finds and summarizes the latest cybersecurity news, focusing on international sources.",
+  "requestFramePermissions": []
+}
